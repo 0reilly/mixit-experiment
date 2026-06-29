@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Results (generated)
+results.json
+*_results.json
+*_results_data.json
+
+# OS
+.DS_Store
